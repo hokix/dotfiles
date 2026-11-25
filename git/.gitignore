@@ -50,3 +50,5 @@ graphify-out/
 .codewhale/
 nohup.out
 .worktrees/
+.scratch/
+.archify/

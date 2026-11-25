@@ -1,0 +1,102 @@
+# Portable Codex preferences; machine-local settings and trust state are excluded.
+model = "gpt-6.1-sol"
+service_tier = "default"
+model_reasoning_effort = "xhigh"
+plan_mode_reasoning_effort = "xhigh"
+approvals_reviewer = "auto_review"
+sandbox_mode = "workspace-write"
+
+[approval_policy]
+
+[approval_policy.granular]
+sandbox_approval = true
+rules = true
+request_permissions = true
+skill_approval = true
+mcp_elicitations = true
+
+[features]
+hooks = true
+apps = false
+goals = true
+unified_exec = true
+multi_agent = true
+plugins = true
+memories = true
+
+[features.multi_agent_v2]
+max_concurrent_threads_per_session = 10000
+tool_namespace = "agents"
+enabled = true
+
+[memories]
+use_memories = true
+generate_memories = true
+
+[marketplaces]
+
+[marketplaces.ponytail]
+source_type = "git"
+source = "https://github.com/DietrichGebert/ponytail.git"
+
+[plugins]
+
+[plugins."ponytail@ponytail"]
+enabled = true
+
+[plugins."codex-security@openai-curated"]
+enabled = true
+
+[agents]
+
+[agents.douyu-weibo-classifier]
+config_file = "./agents/douyu-weibo-classifier.toml"
+
+[agents.xhs-douyu-sentiment-classifier]
+config_file = "./agents/xhs-douyu-sentiment-classifier.toml"
+
+[agents.lazycodex-clone-fidelity-reviewer]
+config_file = "./agents/lazycodex-clone-fidelity-reviewer.toml"
+
+[agents.lazycodex-code-reviewer]
+config_file = "./agents/lazycodex-code-reviewer.toml"
+
+[agents.lazycodex-gate-reviewer]
+config_file = "./agents/lazycodex-gate-reviewer.toml"
+
+[agents.lazycodex-qa-executor]
+config_file = "./agents/lazycodex-qa-executor.toml"
+
+[notice]
+hide_world_writable_warning = true
+hide_full_access_warning = true
+hide_rate_limit_model_nudge = true
+
+[tui]
+theme = "catppuccin-mocha"
+status_line = ["model", "project-name", "context-used"]
+status_line_use_colors = true
+notifications = ["agent-turn-complete"]
+notification_method = "auto"
+
+[sandbox_workspace_write]
+network_access = true
+
+[mcp_servers]
+
+[mcp_servers.openaiDeveloperDocs]
+url = "https://developers.openai.com/mcp"
+
+[mcp_servers.rea]
+command = "npx"
+args = ["-y", "rea-agents@6.7.0", "mcp"]
+startup_timeout_sec = 30
+tool_timeout_sec = 450
+
+[auto_review]
+extra_policy = '''
+The user explicitly authorizes routine GitNexus index creation and refresh for local repositories and worktrees whose resolved paths are under ~/workspace.ord or ~/workspace, including stale-index notices from the local GitNexus hook during development or review.
+Approve GitNexus analyze commands with --index-only for these targets, whether invoked through gitnexus, node .gitnexus/run.cjs, bunx gitnexus@latest, npx gitnexus@latest (with optional -y), or pnpm dlx gitnexus@latest. Normal index options such as --pdg, --force, and --name are included.
+Authorized side effects are downloading and executing GitNexus and its required dependencies from the configured package registry, writing their package-manager caches and temporary files, writing the target repository's .gitnexus index, and updating ~/.gitnexus/registry.json. Approve sandbox escalation needed for these specific side effects. The local stale-index hook is an expected trigger; do not deny this maintenance solely because the user primarily requested code work rather than indexing.
+This exception does not authorize unrelated commands, edits to repository source or project instruction files, global tool installation, uploading repository content, remote publishing, deleting source data, or production access. Apply the existing review policy to all other actions.
+'''
