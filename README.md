@@ -62,7 +62,7 @@ My Windows🪟/Linux🐧/macOS🍎 dotfiles managed by [stow 📦](https://www.g
 ## 📊 Repository Stats
 
 <!-- STATS_START -->
-- **Configuration Packages:** 27
+- **Configuration Packages:** 28
 - **Neovim Lua Files:** 40
 - **Shell Config Files:** 3
 <!-- STATS_END -->
