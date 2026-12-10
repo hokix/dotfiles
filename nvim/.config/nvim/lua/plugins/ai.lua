@@ -27,6 +27,12 @@ return {
           omp = {
             cmd = { "omp" },
           },
+          antigravity = {
+            cmd = { "agy" },
+          },
+          codex_api = {
+            cmd = { "codex-api" },
+          },
         },
       },
     },
