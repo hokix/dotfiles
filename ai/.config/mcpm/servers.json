@@ -1,0 +1,83 @@
+{
+  "figma": {
+    "name": "figma",
+    "profile_tags": [],
+    "enabled": null,
+    "command": "npx",
+    "args": [
+      "-y",
+      "figma-developer-mcp",
+      "--figma-api-key=${FIGMA_API_KEY}",
+      "--stdio"
+    ],
+    "env": {
+      "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+    }
+  },
+  "git": {
+    "name": "git",
+    "profile_tags": [
+      "coding"
+    ],
+    "enabled": null,
+    "command": "mcp-server-git",
+    "args": [],
+    "env": {}
+  },
+  "gitnexus": {
+    "name": "gitnexus",
+    "profile_tags": [
+      "coding"
+    ],
+    "enabled": null,
+    "command": "npx",
+    "args": [
+      "-y",
+      "gitnexus@latest",
+      "mcp"
+    ],
+    "env": {}
+  },
+  "local_figma": {
+    "name": "local_figma",
+    "profile_tags": [],
+    "enabled": null,
+    "url": "http://127.0.0.1:3845/mcp",
+    "headers": {}
+  },
+  "memory": {
+    "name": "memory",
+    "profile_tags": [],
+    "enabled": null,
+    "command": "npx",
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-memory"
+    ],
+    "env": {}
+  },
+  "playwright": {
+    "name": "playwright",
+    "profile_tags": [],
+    "enabled": null,
+    "command": "npx",
+    "args": [
+      "@playwright/mcp@latest",
+      "--browser=msedge"
+    ],
+    "env": {}
+  },
+  "postman-api-mcp": {
+    "name": "postman-api-mcp",
+    "profile_tags": [],
+    "enabled": null,
+    "command": "npx",
+    "args": [
+      "@postman/postman-mcp-server",
+      "--full"
+    ],
+    "env": {
+      "POSTMAN_API_KEY": "${POSTMAN_API_KEY}"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+show_tab = false
+group_gap = true
+variant = "auto"
+follow_appearance = true

@@ -1,0 +1,26 @@
+{
+  "agents": {
+    "antigravity": {
+      "commandPatterns": [
+        "/agy(?:\\s|$)",
+        "^/opt/homebrew/Caskroom/antigravity-cli/[^/\\s]+/antigravity(?:\\s|$)"
+      ]
+    }
+  },
+  "notifications": {
+    "enabled": true
+  },
+  "iconStyle": "dot",
+  "theme": "catppuccin-macchiato",
+  "showPreview": true,
+  "groupBy": "none",
+  "previewWidth": 50,
+  "promptDisplay": "row2",
+  "columns": {
+    "row2": {
+      "left": [
+        "prompt"
+      ]
+    }
+  }
+}

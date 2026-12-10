@@ -1,0 +1,29 @@
+{
+  "figma": {
+    "type": "npx",
+    "package": "figma-developer-mcp"
+  },
+  "git": {
+    "type": "unknown",
+    "reason": "could not determine source type for command: mcp-server-git"
+  },
+  "gitnexus": {
+    "type": "npx",
+    "package": "gitnexus"
+  },
+  "local_figma": {
+    "type": "remote"
+  },
+  "memory": {
+    "type": "npx",
+    "package": "@modelcontextprotocol/server-memory"
+  },
+  "playwright": {
+    "type": "npx",
+    "package": "@playwright/mcp"
+  },
+  "postman-api-mcp": {
+    "type": "npx",
+    "package": "@postman/postman-mcp-server"
+  }
+}
