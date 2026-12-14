@@ -102,3 +102,36 @@ expected_missing_target="$missing_target_root/.agents/skills"
 }
 
 echo "missing-target post-link support works"
+
+unfold_target_root="$scratch_dir/unfold-target"
+unfold_package_root="$scratch_dir/unfold-dotfiles"
+
+mkdir -p \
+  "$unfold_package_root/demo/.config/mcphub" \
+  "$unfold_target_root/.config"
+
+touch "$unfold_package_root/demo/.config/mcphub/servers.json"
+stow -d "$unfold_package_root" -t "$unfold_target_root" demo
+
+DRY_RUN=true DOTFILES_DIR="$unfold_package_root" TARGET_DIR="$unfold_target_root" \
+  bash "$repo_root/stow-with-dirs.sh" demo >/dev/null
+
+[[ -L "$unfold_target_root/.config/mcphub" ]] || {
+  echo "expected DRY_RUN to leave directory symlink untouched" >&2
+  exit 1
+}
+
+DOTFILES_DIR="$unfold_package_root" TARGET_DIR="$unfold_target_root" \
+  bash "$repo_root/stow-with-dirs.sh" demo >/dev/null
+
+[[ -d "$unfold_target_root/.config/mcphub" && ! -L "$unfold_target_root/.config/mcphub" ]] || {
+  echo "expected .config/mcphub to be unfolded into a real directory" >&2
+  exit 1
+}
+
+[[ -L "$unfold_target_root/.config/mcphub/servers.json" ]] || {
+  echo "expected .config/mcphub/servers.json to be a file-level symlink" >&2
+  exit 1
+}
+
+echo "directory symlink unfolding works"

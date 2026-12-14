@@ -1,1 +1,3 @@
 \.stow-post-links
+.*\.lock$
+\.mcp-writer\.binding$

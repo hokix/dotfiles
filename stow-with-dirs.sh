@@ -46,6 +46,13 @@ log_error() {
     echo -e "${RED}[ERROR]${NC} $*"
 }
 
+resolve_dir_path() {
+    local path="$1"
+    if [[ -d "$path" ]]; then
+        (cd -P "$path" 2>/dev/null && pwd -P) || true
+    fi
+}
+
 apply_post_links() {
     local package="$1"
     local config_path="$package/.stow-post-links"
@@ -167,7 +174,19 @@ for package in "$@"; do
             target_path="$TARGET_DIR/$dir"
 
             if [[ -L "$target_path" ]]; then
-                log_warn "  $dir is a symlink (will be unfolded by stow)"
+                expected_pkg_dir="$(resolve_dir_path "$DOTFILES_DIR/$package/$dir")"
+                resolved_target="$(resolve_dir_path "$target_path")"
+                if [[ -n "$resolved_target" && "$resolved_target" == "$expected_pkg_dir" ]]; then
+                    if [[ "$DRY_RUN" == "true" ]]; then
+                        log_info "  [DRY] Would unfold directory symlink: $dir"
+                    else
+                        rm "$target_path"
+                        mkdir -p "$target_path"
+                        log_success "  ✓ Unfolded directory symlink: $dir"
+                    fi
+                else
+                    log_warn "  $dir is a symlink (will be unfolded by stow)"
+                fi
             elif [[ -d "$target_path" ]]; then
                 log_info "  ✓ $dir (exists)"
             else
