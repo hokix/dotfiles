@@ -66,14 +66,14 @@
       "updatedAt": "2026-11-02T01:59:19.627Z"
     },
     "ask-matt": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
       "installedAt": "2026-06-29T02:46:17.797Z",
-      "skillFolderHash": "b1734482407b989385050967838059194c527f3e",
+      "skillFolderHash": "5335e4c6f4d929dbc85083247dab246859da1f8b",
       "skillPath": "skills/engineering/ask-matt/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T02:35:03.847Z"
+      "updatedAt": "2026-12-11T02:07:28.837Z"
     },
     "code-review": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
@@ -728,13 +728,14 @@
       "updatedAt": "2026-08-24T09:31:22.599Z"
     },
     "lark-wiki": {
+      "commit": "8c3fe096675f7acf8faa8638be10e6527e9ab2e8",
       "installedAt": "2026-03-30T09:23:06.750Z",
-      "skillFolderHash": "27af16b1989a7e34ab6c3be27c5344ab68a1b863",
+      "skillFolderHash": "af446daf3662dbe7f6a1c5cd35d137c12947a75f",
       "skillPath": "skills/lark-wiki/SKILL.md",
       "source": "larksuite/cli",
       "sourceType": "github",
       "sourceUrl": "https://github.com/larksuite/cli.git",
-      "updatedAt": "2026-09-17T01:36:43.675Z"
+      "updatedAt": "2026-12-11T02:07:31.150Z"
     },
     "lark-workflow-meeting-summary": {
       "installedAt": "2026-03-30T09:23:08.463Z",
@@ -859,14 +860,14 @@
       "updatedAt": "2026-10-27T05:40:49.084Z"
     },
     "opencli-browser": {
-      "commit": "ebdaf75cd07b2ff4e17a6cc5a51d421b2be6746a",
+      "commit": "39f6019a7287977ab3f677a05f187cbc99c86c83",
       "installedAt": "2026-06-24T09:23:29.956Z",
-      "skillFolderHash": "55b8f354a62e7e62c90d54051e3066b1fd9ca914",
+      "skillFolderHash": "f752c8f5702d3213fbf440ef62373c10a362d4fe",
       "skillPath": "skills/opencli-browser/SKILL.md",
       "source": "jackwener/opencli",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jackwener/opencli.git",
-      "updatedAt": "2026-12-07T02:35:10.076Z"
+      "updatedAt": "2026-12-14T06:51:09.394Z"
     },
     "opencli-usage": {
       "commit": "ebdaf75cd07b2ff4e17a6cc5a51d421b2be6746a",
@@ -951,14 +952,14 @@
       "updatedAt": "2026-12-07T02:35:04.420Z"
     },
     "setup-matt-pocock-skills": {
-      "commit": "9169c92c5e536f285f006f878095963b4afc675e",
+      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "installedAt": "2026-06-29T02:46:17.810Z",
-      "skillFolderHash": "7379433cdc4d65a022cf6747153be29e38a54fbf",
+      "skillFolderHash": "c85acd4903824897834415e21a54643ca9b9c4c9",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-08T10:55:29.958Z"
+      "updatedAt": "2026-12-14T06:51:01.535Z"
     },
     "skill-creator": {
       "installedAt": "2026-03-16T11:26:57.209Z",
@@ -971,13 +972,14 @@
       "updatedAt": "2026-08-24T09:15:20.393Z"
     },
     "tdd": {
+      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "installedAt": "2026-06-29T02:46:17.811Z",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
       "skillPath": "skills/engineering/tdd/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-08T01:52:14.111Z"
+      "updatedAt": "2026-12-14T06:51:01.549Z"
     },
     "teach": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
@@ -1038,14 +1040,14 @@
       "updatedAt": "2026-10-08T01:52:43.684Z"
     },
     "wayfinder": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "installedAt": "2026-07-15T03:01:59.261Z",
-      "skillFolderHash": "c07afab997657c6a95f4a26bc335d6bc431e81a9",
+      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T02:35:04.684Z"
+      "updatedAt": "2026-12-14T06:51:06.587Z"
     },
     "weekly-duty-report-cli": {
       "installedAt": "2026-04-14T11:15:01.633Z",

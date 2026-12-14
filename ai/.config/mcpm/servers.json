@@ -79,5 +79,13 @@
     "env": {
       "POSTMAN_API_KEY": "${POSTMAN_API_KEY}"
     }
+  },
+  "context-mode": {
+    "name": "context-mode",
+    "profile_tags": [],
+    "enabled": null,
+    "command": "context-mode",
+    "args": [],
+    "env": {}
   }
 }

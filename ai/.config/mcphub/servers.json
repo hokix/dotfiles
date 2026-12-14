@@ -1,10 +1,28 @@
 {
   "mcpServers": {
     "mcpm_profile_coding": {
+      "tools": [
+        "*"
+      ],
       "type": "local",
       "command": "mcpm",
-      "args": ["profile", "run", "coding"],
-      "tools": ["*"]
+      "args": [
+        "profile",
+        "run",
+        "coding"
+      ]
+    },
+    "context-mode": {
+      "tools": [
+        "*"
+      ],
+      "type": "local",
+      "command": "/opt/homebrew/opt/node/bin/node",
+      "args": [
+        "/opt/homebrew/lib/node_modules/context-mode/server.mjs",
+        "--agent",
+        "copilot-cli"
+      ]
     }
   }
 }
