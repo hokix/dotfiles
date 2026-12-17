@@ -76,14 +76,14 @@
       "updatedAt": "2026-12-11T02:07:28.837Z"
     },
     "code-review": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-07-15T03:01:59.267Z",
-      "skillFolderHash": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
+      "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "skillPath": "skills/engineering/code-review/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T02:35:03.935Z"
+      "updatedAt": "2026-12-15T05:52:07.300Z"
     },
     "codebase-design": {
       "installedAt": "2026-06-29T02:46:17.801Z",
@@ -273,14 +273,14 @@
       "updatedAt": "2026-12-02T02:19:09.037Z"
     },
     "figma-use": {
-      "commit": "fd763fbd0ea72d62ebb976647a42029722071c7d",
+      "commit": "e148867014aba9505c83f8f44c6567a729f77ef6",
       "installedAt": "2026-04-09T09:23:17.286Z",
-      "skillFolderHash": "2978c03bf94b09de60e4d4e77c91ee2835772a91",
+      "skillFolderHash": "c1ff7f5349cafa17dfc1b37958a5a8eff458d87e",
       "skillPath": "skills/figma-use/SKILL.md",
       "source": "figma/mcp-server-guide",
       "sourceType": "github",
       "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
-      "updatedAt": "2026-12-10T01:52:06.926Z"
+      "updatedAt": "2026-12-17T01:57:25.841Z"
     },
     "gitnexus-cli": {
       "commit": "90f7a2e11e4c3a27a255081b0f1eb5f0ea11c66a",
@@ -480,14 +480,14 @@
       "updatedAt": "2026-12-07T02:35:04.151Z"
     },
     "implement": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "installedAt": "2026-06-29T02:46:17.819Z",
-      "skillFolderHash": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
+      "skillFolderHash": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T02:35:04.198Z"
+      "updatedAt": "2026-12-17T01:57:24.446Z"
     },
     "implement-spec": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
@@ -500,14 +500,14 @@
       "updatedAt": "2026-12-07T02:35:04.250Z"
     },
     "improve-codebase-architecture": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-06-29T02:46:17.816Z",
-      "skillFolderHash": "008e786d49ce1d7deac4d74ca3c39e95741d44a9",
+      "skillFolderHash": "613f044467ff738b3478f4bf1cdd876f34db7f74",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T02:35:04.305Z"
+      "updatedAt": "2026-12-15T05:52:08.874Z"
     },
     "json-canvas": {
       "installedAt": "2026-03-16T11:21:42.079Z",
@@ -784,31 +784,34 @@
       "updatedAt": "2026-11-13T02:54:19.703Z"
     },
     "obsidian-bases": {
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "installedAt": "2026-03-16T11:21:43.076Z",
-      "skillFolderHash": "a8caaad0163e85df56a2383c9ce23e0a98514766",
+      "skillFolderHash": "cb6e0e31e0a27c9eb9713b36eee60b5ec363c7bb",
       "skillPath": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
       "source": "kepano/obsidian-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "updatedAt": "2026-11-13T02:53:56.478Z"
+      "updatedAt": "2026-12-15T05:52:10.136Z"
     },
     "obsidian-cli": {
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "installedAt": "2026-03-16T11:21:43.646Z",
-      "skillFolderHash": "7895d744e94b22beeac2174a3fbe0835420f3697",
+      "skillFolderHash": "696b97ed34dd03adaf289461f763bb78e001f145",
       "skillPath": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
       "source": "kepano/obsidian-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "updatedAt": "2026-11-13T02:53:56.501Z"
+      "updatedAt": "2026-12-15T05:52:10.139Z"
     },
     "obsidian-markdown": {
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "installedAt": "2026-03-16T11:21:44.716Z",
-      "skillFolderHash": "9b92de4889980e903edfa2865f3401d08d782c3e",
+      "skillFolderHash": "36b71678f9559692d41f6eefaf8a32f71c72c68a",
       "skillPath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
       "source": "kepano/obsidian-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "updatedAt": "2026-11-13T02:53:56.542Z"
+      "updatedAt": "2026-12-15T05:52:10.148Z"
     },
     "obsidian-project-docs": {
       "commit": "874e862234caaf41e927b6f6fb7fa5456df91b35",
@@ -952,14 +955,14 @@
       "updatedAt": "2026-12-07T02:35:04.420Z"
     },
     "setup-matt-pocock-skills": {
-      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "installedAt": "2026-06-29T02:46:17.810Z",
-      "skillFolderHash": "c85acd4903824897834415e21a54643ca9b9c4c9",
+      "skillFolderHash": "0b4c5caae7759a359178e2958ee89643864ab5c1",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-14T06:51:01.535Z"
+      "updatedAt": "2026-12-17T01:57:25.819Z"
     },
     "skill-creator": {
       "installedAt": "2026-03-16T11:26:57.209Z",
@@ -982,14 +985,14 @@
       "updatedAt": "2026-12-14T06:51:01.549Z"
     },
     "teach": {
-      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-06-29T02:46:17.812Z",
-      "skillFolderHash": "d4df5a54aa4c4d5f105c0822446896f296d23867",
+      "skillFolderHash": "7ae07617979cbb2ad1a90bc4668c2f4f60538e30",
       "skillPath": "skills/productivity/teach/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T02:35:04.589Z"
+      "updatedAt": "2026-12-15T05:52:10.132Z"
     },
     "to-questionnaire": {
       "installedAt": "2026-08-06T12:12:05.831Z",
