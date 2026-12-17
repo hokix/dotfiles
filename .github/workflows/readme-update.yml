@@ -21,9 +21,9 @@ jobs:
       - name: Count configuration files
         id: count
         run: |
-          echo "lua_files=$(find nvim -name '*.lua' -type f 2>/dev/null | wc -l)" >> $GITHUB_OUTPUT
-          echo "total_configs=$(find . -maxdepth 1 -type d | tail -n +2 | wc -l)" >> $GITHUB_OUTPUT
-          echo "shell_files=$(find bash zsh -type f 2>/dev/null | wc -l)" >> $GITHUB_OUTPUT
+          echo "lua_files=$(find nvim -name '*.lua' -type f 2>/dev/null | wc -l | tr -d ' ')" >> $GITHUB_OUTPUT
+          echo "total_configs=$(find . -maxdepth 1 -mindepth 1 -type d ! -name '.*' ! -name 'docs' ! -name 'tests' | wc -l | tr -d ' ')" >> $GITHUB_OUTPUT
+          echo "shell_files=$(find bash zsh -type f 2>/dev/null | wc -l | tr -d ' ')" >> $GITHUB_OUTPUT
 
       - name: Update README with stats
         run: |
