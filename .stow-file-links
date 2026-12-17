@@ -1,0 +1,9 @@
+# Packages deployed with file-level symlinks (pre-created directories,
+# directory symlink unfolding, and optional .stow-post-links).
+# Packages not listed here are deployed directly with standard `stow`.
+#
+# One package name per line. Blank lines and comments (#) are ignored.
+
+ai
+git
+herdr

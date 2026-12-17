@@ -56,8 +56,10 @@ directory; for example, `nvim/.config/nvim/init.lua` is deployed as
 - Editor and language-tool packages include `nvim`, `vim`, `git`, `go`,
   `clang`, `gdb`, `python`, and `taplo`.
 - `ai` centralizes configuration shared by several AI coding tools.
-- `stow-with-dirs.sh` is the main executable: it creates target directories,
-  invokes Stow, and applies optional package-specific post-links.
+- `stow-with-dirs.sh` is the main executable: for packages listed in
+  `.stow-file-links`, it pre-creates target directories, unfolds package
+  directory symlinks, invokes Stow, and applies optional `.stow-post-links`;
+  for all other packages, it runs standard Stow directly.
 - `tests/stow-with-dirs-post-links.sh` is the focused regression test for the
   wrapper. There is no application server, database, or compiled build output.
 
@@ -102,9 +104,10 @@ DRY_RUN=true ./stow-with-dirs.sh git nvim zsh
 ./stow-with-dirs.sh git nvim zsh
 ```
 
-Prefer the wrapper over bare `stow`: pre-creating nested directories avoids
-coarse directory symlinks. Always use it for `ai`, whose `.stow-post-links`
-also creates the cross-tool links. Use `DOTFILES_DIR` and `TARGET_DIR` to test
+Prefer the wrapper over bare `stow`: packages listed in `.stow-file-links`
+(such as `ai`, `git`, and `herdr`) pre-create nested directories to avoid
+coarse directory symlinks and apply `.stow-post-links`, while other packages
+fall through to standard `stow`. Use `DOTFILES_DIR` and `TARGET_DIR` to test
 against a temporary tree:
 
 ```bash

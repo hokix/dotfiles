@@ -86,12 +86,16 @@ Each top-level directory is an independent Stow package mirroring `$HOME`:
 
 ## How It Works
 
-### File-Level Symlinks & Post-Links (`stow-with-dirs.sh`)
+### File-Level Symlinks & Post-Links (`stow-with-dirs.sh` + `.stow-file-links`)
 
-Prefer [`./stow-with-dirs.sh`](./stow-with-dirs.sh) over bare `stow`:
+Use [`./stow-with-dirs.sh`](./stow-with-dirs.sh) as the unified entry point for all packages. Its behavior is controlled by [`.stow-file-links`](./.stow-file-links):
 
-1. **Pre-creates nested target directories** (and unfolds existing directory symlinks pointing into the repo) so Stow creates file-level symlinks instead of folding whole directories—keeping runtime state and local files out of Git.
-2. **Applies `.stow-post-links` rules** (`<link-path>:<target-path>`, relative to `$TARGET_DIR`) to wire cross-tool symlinks cleanly and safely (refusing to overwrite existing non-symlink paths).
+- **Listed packages** (currently `ai`, `git`, `herdr`):
+  1. **Pre-creates nested target directories** (and unfolds existing directory symlinks pointing into the repo) so Stow creates file-level symlinks instead of folding whole directories—keeping runtime state, caches, and credentials out of Git.
+  2. **Applies `.stow-post-links` rules** (`<link-path>:<target-path>`, relative to `$TARGET_DIR`) to wire cross-tool symlinks cleanly and safely (refusing to overwrite existing non-symlink paths).
+- **All other packages** (e.g., `nvim`, `zsh`, `tmux`): deployed directly with standard `stow`, preserving default directory folding.
+
+Run `./stow-with-dirs.sh` with no arguments to see each package's active mode, and check the script logs during deployment to confirm whether a package runs in `file-links` or `standard stow` mode.
 
 ### Shared AI Tooling (`ai`)
 
