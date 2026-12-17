@@ -133,7 +133,7 @@ GitHub Actions continuously checks:
 ## Repository Stats
 
 <!-- STATS_START -->
-- **Configuration Packages:** 28
+- **Configuration Packages:** 23
 - **Neovim Lua Files:** 40
 - **Shell Config Files:** 3
 <!-- STATS_END -->
