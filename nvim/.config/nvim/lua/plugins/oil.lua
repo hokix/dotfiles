@@ -34,6 +34,30 @@ return {
       },
     },
     keys = { { "-", "<cmd>Oil --float<cr>", desc = "Open parent directory" } },
+    init = function()
+      vim.api.nvim_create_autocmd("User", {
+        group = vim.api.nvim_create_augroup("oil_snacks_rename", { clear = true }),
+        pattern = "OilActionsPost",
+        callback = function(event)
+          if not event.data or event.data.err then
+            return
+          end
+          local ok, util = pcall(require, "oil.util")
+          if not ok or not (Snacks and Snacks.rename) then
+            return
+          end
+          for _, action in ipairs(event.data.actions or {}) do
+            if action.type == "move" then
+              local src_scheme, src_path = util.parse_url(action.src_url)
+              local dest_scheme, dest_path = util.parse_url(action.dest_url)
+              if src_scheme == "oil://" and dest_scheme == "oil://" and src_path and dest_path then
+                Snacks.rename.on_rename_file(src_path, dest_path)
+              end
+            end
+          end
+        end,
+      })
+    end,
     lazy = false,
   },
   {

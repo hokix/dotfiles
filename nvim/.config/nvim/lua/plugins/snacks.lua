@@ -1,3 +1,26 @@
+local function gitlab_url_patterns()
+  local patterns = {}
+  for _, name in ipairs({ "GITLAB_HOST", "GITLAB_URL" }) do
+    local raw = vim.env[name]
+    if raw and raw ~= "" then
+      for entry in raw:gmatch("[^,%s]+") do
+        local host = entry:gsub("^https?://", ""):gsub("/.*$", ""):gsub(":%d+$", "")
+        if host ~= "" then
+          patterns[vim.pesc(host)] = {
+            branch = "/-/tree/{branch}",
+            file = "/-/blob/{branch}/{file}#L{line_start}-{line_end}",
+            permalink = "/-/blob/{commit}/{file}#L{line_start}-{line_end}",
+            commit = "/-/commit/{commit}",
+          }
+        end
+      end
+    end
+  end
+  return next(patterns) and patterns or nil
+end
+
+local gitlab_patterns = gitlab_url_patterns()
+
 return {
   {
     "folke/snacks.nvim",
@@ -7,6 +30,9 @@ return {
       image = {
         enabled = true,
       },
+      gitbrowse = gitlab_patterns and {
+        url_patterns = gitlab_patterns,
+      } or nil,
       picker = {
         sources = {
           files = {
@@ -22,6 +48,22 @@ return {
             ignored = true,
           },
         },
+      },
+    },
+    keys = {
+      {
+        "<leader><space>",
+        function()
+          Snacks.picker.smart()
+        end,
+        desc = "Smart Find Files",
+      },
+      {
+        "<leader>gR",
+        function()
+          Snacks.picker.git_branches()
+        end,
+        desc = "Git Branches",
       },
     },
   },
