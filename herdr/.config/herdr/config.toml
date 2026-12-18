@@ -34,23 +34,23 @@ split_vertical = "prefix+%"
 
 [[keys.command]]
 key = "ctrl+h"
-type = "plugin_action"
-command = "herdr-nvim-nav.left"
+type = "shell"
+command = '''exec bash "$(dirname "$(realpath "${HERDR_CONFIG_PATH:-${XDG_CONFIG_HOME:-$HOME/.config}/herdr/config.toml}")")/navigate-pane.sh" left'''
 
 [[keys.command]]
 key = "ctrl+j"
-type = "plugin_action"
-command = "herdr-nvim-nav.down"
+type = "shell"
+command = '''exec bash "$(dirname "$(realpath "${HERDR_CONFIG_PATH:-${XDG_CONFIG_HOME:-$HOME/.config}/herdr/config.toml}")")/navigate-pane.sh" down'''
 
 [[keys.command]]
 key = "ctrl+k"
-type = "plugin_action"
-command = "herdr-nvim-nav.up"
+type = "shell"
+command = '''exec bash "$(dirname "$(realpath "${HERDR_CONFIG_PATH:-${XDG_CONFIG_HOME:-$HOME/.config}/herdr/config.toml}")")/navigate-pane.sh" up'''
 
 [[keys.command]]
 key = "ctrl+l"
-type = "plugin_action"
-command = "herdr-nvim-nav.right"
+type = "shell"
+command = '''exec bash "$(dirname "$(realpath "${HERDR_CONFIG_PATH:-${XDG_CONFIG_HOME:-$HOME/.config}/herdr/config.toml}")")/navigate-pane.sh" right'''
 
 [[keys.command]]
 key = "prefix+a"

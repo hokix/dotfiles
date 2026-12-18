@@ -1,6 +1,10 @@
+local in_tmux = (vim.env.TMUX or "") ~= ""
+local in_herdr = (vim.env.HERDR_PANE_ID or "") ~= ""
+
 return {
   {
     "alexghergh/nvim-tmux-navigation",
+    cond = in_tmux or not in_herdr,
     opts = {
       disable_when_zoomed = true, -- defaults to false
     },

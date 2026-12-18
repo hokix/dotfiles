@@ -20,8 +20,13 @@ return {
           },
         },
         mux = {
-          enabled = false,
+          enabled = true,
           backend = "tmux",
+          create = "split",
+          split = {
+            vertical = true,
+            size = 0.35,
+          },
         },
         tools = {
           omp = {
