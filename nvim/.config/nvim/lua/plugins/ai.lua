@@ -20,7 +20,7 @@ return {
           },
         },
         mux = {
-          enabled = true,
+          enabled = false,
           backend = "tmux",
         },
         tools = {
