@@ -65,6 +65,34 @@ return {
         end,
         desc = "Git Branches",
       },
+      {
+        "<leader>gi",
+        function()
+          require("custom.gitlab.issues").open({ state = "opened" })
+        end,
+        desc = "Issues (open)",
+      },
+      {
+        "<leader>gI",
+        function()
+          require("custom.gitlab.issues").open({ state = "all" })
+        end,
+        desc = "Issues (all)",
+      },
+      {
+        "<leader>gp",
+        function()
+          require("custom.gitlab.mrs").open({ state = "opened" })
+        end,
+        desc = "Pull/Merge Requests (open)",
+      },
+      {
+        "<leader>gP",
+        function()
+          require("custom.gitlab.mrs").open({ state = "all" })
+        end,
+        desc = "Pull/Merge Requests (all)",
+      },
     },
   },
 }

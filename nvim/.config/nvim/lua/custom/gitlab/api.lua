@@ -44,30 +44,4 @@ function M.request_json(root, endpoint, callback, paginate)
   end
 end
 
-function M.request_mr_diffs(root, project_id, mr_iid, callback)
-  local base_endpoint = ("projects/%d/merge_requests/%d"):format(project_id, mr_iid)
-  M.request_json(root, base_endpoint .. "/diffs?per_page=100", function(changes, request_err, details)
-    if changes then
-      callback(changes)
-      return
-    end
-    if not details or details.http_status ~= 404 then
-      callback(nil, request_err)
-      return
-    end
-
-    M.request_json(root, base_endpoint .. "/changes?access_raw_diffs=true", function(legacy, legacy_err)
-      if not legacy then
-        callback(nil, ("%s; legacy changes request failed: %s"):format(request_err, legacy_err))
-        return
-      end
-      if type(legacy.changes) ~= "table" then
-        callback(nil, "legacy changes response did not contain a changes array")
-        return
-      end
-      callback(legacy.changes)
-    end)
-  end, true)
-end
-
 return M

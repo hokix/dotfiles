@@ -50,6 +50,36 @@ return {
       end
 
       return {
+        keymaps = {
+          global = {
+            add_assignee = "<leader>gmaa",
+            delete_assignee = "<leader>gmad",
+            add_label = "<leader>gmla",
+            delete_label = "<leader>gmld",
+            add_reviewer = "<leader>gmra",
+            delete_reviewer = "<leader>gmrd",
+            approve = "<leader>gmA",
+            revoke = "<leader>gmR",
+            merge = "<leader>gmM",
+            set_auto_merge = "<leader>gmm",
+            rebase = "<leader>gmrr",
+            rebase_skip_ci = "<leader>gmrs",
+            rebase_force = "<leader>gmrf",
+            create_mr = "<leader>gmC",
+            choose_merge_request = "<leader>gmc",
+            start_review = "<leader>gmS",
+            reload_review = "<leader>gm<C-R>",
+            close_review = "<leader>gmQ",
+            summary = "<leader>gms",
+            copy_mr_url = "<leader>gmu",
+            open_in_browser = "<leader>gmo",
+            create_note = "<leader>gmn",
+            pipeline = "<leader>gmp",
+            toggle_discussions = "<leader>gmd",
+            toggle_draft_mode = "<leader>gmD",
+            publish_all_drafts = "<leader>gmP",
+          },
+        },
         auth_provider = function()
           local state = require("gitlab.state")
           local token, url, err = state.default_auth_provider()
@@ -116,7 +146,10 @@ return {
     optional = true,
     opts = {
       spec = {
-        { "gl", group = "gitlab", icon = " " },
+        { "<leader>gm", group = "gitlab mr", icon = " " },
+        { "<leader>gma", group = "assignee" },
+        { "<leader>gml", group = "label" },
+        { "<leader>gmr", group = "reviewer/rebase" },
       },
     },
   },
